@@ -1,0 +1,605 @@
+*{
+    margin: 0;
+    padding: 0;
+   
+}
+.container{
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+ 
+}
+/* Navbar */
+.header{
+    padding: 0 20px;
+}
+.nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.menu {
+    margin-top: 20px;
+    display: flex;
+    list-style: none;
+    gap: 10px;
+    color: black;
+    font-size: 20px;
+}
+.logo{
+    font-weight: bold;
+    font-size: 10px;  
+    padding: 5px; 
+}
+/*End Navbar */
+
+
+/*Hero section */
+.hero{
+    padding: 80px  0;
+}
+
+.hero-flex{
+    display: flex;
+}
+.hero-img img{
+    width: 100%;
+}
+.hero-text{
+ padding-top: 90px;
+}
+.hero-text h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.hero-text p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.hero-btn{
+    padding: 10px 10px;
+    border-radius: 15px 15px;
+    color: aliceblue;background: rgb(40, 121, 164);
+}
+/* End Hero section */
+
+/* Service section */
+.services{
+    background: white;
+    text-align: center; 
+}
+.services h3{
+   font-size: 30px;
+   margin-bottom: 20px;
+}
+.service-desc{
+    max-width: 1000px;
+    margin: 40px 50px;
+}
+.service-grid{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+   
+}
+.card{
+    background: white;
+    box-shadow: inset;
+    border-radius: 10px 10px;
+    border: 1px solid gainsboro;
+    margin-bottom: 30px;
+    text-align: left;
+}
+.card img{
+    width: 40px;
+    padding: 20px 10px;
+    
+}
+.card h4{
+   padding:  15px 15px;
+   font-weight: bold;
+   font-size: 20px;
+}
+.card p{
+   padding:  15px 15px;
+   font-size: 20px;
+}
+.service-btn{
+    color: blueviolet;
+    border: 1px solid rgb(12, 34, 176);
+    padding: 10px 10px;
+    border-radius: 10px 10px;  
+}
+/* End Service section */
+
+/* healthcare section */
+
+.healthcare{
+    margin-top: 90px;
+}
+.lead-img{
+       width: 100%;
+      
+    
+}
+.lead{
+    display: flex;
+    margin: auto;
+    align-items: center;
+    gap: 40px;
+}
+.lead-text{
+    justify-content: center;
+    text-align: center;
+    padding-bottom: 40px;
+}
+.lead-text h3{
+    text-align: center;
+    font-size: 30px;
+    padding-bottom: 30px;
+}
+.lead-text p{
+    text-align: center;
+    font-size: 15px;
+    padding-bottom: 30px;
+}
+.lead-btn{
+    color: rgb(0, 8, 255);
+    border-radius: 10px;
+    border: 1px solid blue;
+    padding: 10px 10px;
+}
+
+/* End healthcare  section */
+
+/*Download section*/
+.dowload{
+    margin-top: 100px;
+}
+
+.dnload{
+    display: flex;
+    align-items: center;
+    gap: 30px;
+}
+
+.dn-text h4{
+font-weight: bold;
+font-size: 30px;
+margin-bottom: 30px;
+}
+.dn-text p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.dn-img img{
+    max-width: 100%;
+}
+.dn-btn{
+    border: 1px solid rgb(11, 27, 117);
+    color: blue;
+    border-radius: 15px 15px;
+    padding: 10px 10px;
+}
+/*End Download  section*/
+
+/*customer  section*/
+.custom{
+    margin-top: 90px;
+    padding: 50px 50px;
+    align-items: center;
+    text-align: center;
+    background: rgb(45, 60, 154);
+    border-radius: 20px;
+}
+.cutomer-card{
+    display: flex;
+}
+ .custom-info{
+    display: flex;
+    gap: 40px;
+ }  
+ .custom-info img{
+    width: 60px;
+ }
+ .custom-ttext{
+    
+ }
+ .custom-ttext h4{
+    font-weight: bold;
+    padding: 10px;
+ }
+ .custom-ttext p{
+    font-size: 15px;
+ }
+ .custom-text{
+    align-items: center;
+    justify-content: center;
+    padding: 30px 70px;
+ }
+
+/*End customer section*/
+
+
+/*Cheeckout section*/
+.checkout{
+    align-items: center;
+    text-align: center;
+    padding: 70px;
+}
+.check-wrapper h2{
+    padding-bottom: 40px;
+}
+.check-card{
+    display: flex;
+    justify-content: center;
+    justify-content: space-between;
+    gap: 30px;
+    padding: 10px 10px;
+    margin-bottom: 50px;
+    
+}
+.check-c-item{
+    background: whitesmoke;
+}
+.check-c-item h3{
+    font-weight: bold;
+    padding: 20px 20px;
+}
+.check-c-item p{
+   font-size: 15px;
+   padding: 20px 20px;
+}
+
+.check-btn{
+    color: blue;
+}
+.check-view{
+   color: rgb(14, 14, 118);
+   padding: 10px 10px;
+}
+
+/*End Cheeckout section*/
+
+
+/*footer section*/
+.foot{
+    background: rgb(150, 191, 202);
+
+}
+
+.footer-grid{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+.f-text{
+    align-items: center;
+    justify-content: center;
+    font-size: 15px;
+}
+span{
+   font-weight: bold;
+  margin-bottom: 40px;
+}
+.footer-item ul li{
+   list-style: none;
+}
+.footer-item img{
+ width: 90px;
+ 
+}
+
+
+/*End footersection*/
+
+/*  Mobile Responsive */
+/* Mobile */
+@media (max-width: 576px) {
+.hero-flex{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+.hero-text h1{
+    font-size: 40px;
+    margin-bottom: 20px;
+}
+.hero-text p{
+    font-size: 28px;
+    margin-bottom: 30px;
+}
+.hero-btn{
+    padding: 15px 15px;
+    border-radius: 15px 15px;
+    font-size: 20px;
+    color: aliceblue;background: rgb(40, 121, 164);
+}
+.logo img{
+    display: none;
+}
+
+.services{
+    background: white;
+    text-align: center; 
+}
+
+.service-desc{
+    font-size: 20px;
+}
+.service-grid {
+   display: grid;
+   grid-template-columns: repeat(2, 1fr);
+}
+.service-btn{
+    color: blueviolet;
+    border: 1px solid rgb(116, 12, 176);
+    padding: 10px 10px;
+    border-radius: 10px 10px;  
+    font-size: 20px;
+}
+
+/* healthcare  section */
+.lead-img{
+       width: 50%; 
+}
+
+.lead-text p{
+    text-align: center;
+    font-size: 20px;
+    padding-bottom: 30px;
+   justify-content: center;
+}
+.lead-btn{
+    color: rgb(0, 8, 255);
+    border-radius: 10px;
+    border: 1px solid blue;
+    padding: 10px 10px;
+    font-size: 20px;
+}
+
+/* End healthcare  section */
+/*Download section*/
+.dowload{
+    margin-top: 10px;
+}
+
+.dnload{
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.dn-text h4{
+font-weight: bold;
+font-size: 30px;
+margin-bottom: 30px;
+}
+.dn-text p{
+    font-size: 20px;
+    margin-bottom: 30px;
+}
+.dn-img img{
+    width: 90%;
+}
+/*custtomer  section */
+.custom{
+    margin-top: 90px;
+    padding: 50px 50px;
+    align-items: center;
+    text-align: center;
+    background: rgb(45, 60, 154);
+    border-radius: 20px;
+}
+.cutomer-card{
+    display: flex;
+    flex-direction: column;
+}
+ .custom-info{
+    display: flex;
+    gap: 40px;
+ }  
+ .custom-info img{
+    width: 40%;
+ }
+ 
+ 
+ .custom-ttext p{
+    font-size: 25px;
+ }
+ .custom-text{
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+ }
+
+/* End custtomer  section */
+/*Cheeckout section*/
+
+.check-c-item h3{
+    font-size: 25px;
+ 
+}
+.check-c-item p{
+   font-size: 25px;
+   padding: 20px 20px;
+}
+
+.check-btn{
+    color: blue;
+    font-size: 20px;
+    padding: 10px 8px;
+    border: 2px solid blue;
+}
+.check-view{
+   color: rgb(14, 14, 118);
+   padding: 10px 10px;
+   font-size: 20px;
+   border: 2px solid blue;
+}
+/*End Cheeckout section*/
+/*footer section*/
+
+.f-text{
+    align-items: center;
+    justify-content: center;
+    font-size: 20px;
+}
+span{
+   font-weight: bold;
+  margin-bottom: 40px;
+}
+
+.footer-item img{
+ width: 80px;
+ 
+}
+
+.footer-item ul li{
+   font-size: 20px;
+}
+/*End footersection*/
+ }
+
+
+ @media (max-width: 768px) {
+.container{
+    width: 90%;
+    margin: auto;
+    justify-content: center;
+    align-items: center;
+}
+.hero {
+    font-size: 18px;
+    padding: 0 19px;
+}
+.services {
+    padding: 10px 10px;
+    background: white;
+    text-align: center;
+}
+.lead {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr); 
+    margin: auto;
+    align-items: center;
+    gap: 40px;
+}
+.lead-text {
+    /* justify-content: center; */
+    text-align: center;
+    /* padding-bottom: 40px; */
+}
+.dnload {
+    /* display: flex; */
+    align-items: center;
+    gap: 30px;
+}
+
+.dn-text h4,p{
+    align-items: center;
+}
+
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+    padding: 10px 10px;
+}
+
+   /*customer */
+.customer{
+ padding: 0 10px;
+}
+.custom {
+    /* margin-top: 90px; */
+   
+    align-items: center;
+    text-align: center;
+    background: rgb(123, 173, 22);
+ 
+}
+.cutomer-card {
+     display: grid;
+     grid-template-columns: 1fr 1fr;
+}
+.custom-info {
+     display: flex;
+     margin-top: 25px;
+   
+}
+.custom-info img {
+ align-items: center;
+ justify-content: center;
+}
+ /*customer */
+  /* healthcare */
+.lead-img {
+    width: 80%;
+    padding-left: 50px;
+}
+  /* healthcare  */
+  /* dnload */
+
+  .dn-img img{
+    max-width: 80%;
+}
+  /*check  */
+  .check-card{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+
+  .check-c-item{
+    width: 100%;
+    max-width: 350px;
+    margin: 0 auto;
+  }
+  /*check  */
+ }
+ 
+ /* Desktop */
+@media (max-width: 968px) {
+
+.hero {
+    padding: 80px 100px;
+}
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 60px;
+    /*  padding: 10px 150px; */
+}
+.dnload {
+    display: flex;
+   
+    gap: 30px;
+    padding: 0 30px;
+}
+.custom {
+    margin-top: 90px;
+    padding: 50px 58px;
+    align-items: center;
+    text-align: center;
+    background: rgb(40, 152, 167);
+    border-radius: 20px;
+}
+.check-card{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+  }
+.foot {
+    background: rgb(150, 191, 202);
+    padding: 10px 10px;
+}
+
+ }
+
+
+  /*  Mobile Responsive */
